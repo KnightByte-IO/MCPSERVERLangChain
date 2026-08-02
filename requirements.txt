@@ -1,0 +1,5 @@
+langchain-groq
+langchain-mcp-adapters
+mcp>=1.24.0,<2
+langgraph
+python-dotenv

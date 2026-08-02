@@ -1,0 +1,12 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.12",
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "python": ".venv/Scripts/python.exe",
+      "extraPaths": [".venv/Lib/site-packages"]
+    }
+  ]
+}
